@@ -18,6 +18,7 @@ import {
 import multer from 'multer';
 import { verifyToken } from '../middleware/auth.js';
 
+
 const authRoutes = express.Router();
 
 const storage = multer.memoryStorage();
@@ -49,4 +50,3 @@ authRoutes.post('/forgot-password-phone', forgotPasswordPhone);
 authRoutes.put("/update-password", updatePassword);
 authRoutes.put("/change-password", verifyToken, changePassword);
 
-export default authRoutes;
