@@ -17,7 +17,10 @@ import {
    from '../controllers/authController.js';
 import multer from 'multer';
 import { verifyToken } from '../middleware/auth.js';
+import { createRequire } from 'module';
 
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 const authRoutes = express.Router();
 
